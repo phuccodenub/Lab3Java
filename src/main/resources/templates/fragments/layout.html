@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<body>
+<header class="header" th:fragment="header">
+    <div class="container header-inner">
+        <div class="brand">Book Manager</div>
+        <nav class="nav">
+            <a th:href="@{/books}">Books</a>
+            <a th:href="@{/books/add}">Add New</a>
+        </nav>
+    </div>
+</header>
+
+<footer class="footer" th:fragment="footer">
+    <div class="container">
+        <span>Spring Boot + Thymeleaf CRUD demo</span>
+    </div>
+</footer>
+</body>
+</html>
